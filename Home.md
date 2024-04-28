@@ -2,7 +2,7 @@
 
 ## ファイル送信者側の操作 - その1
 鍵を共有したい（起点）の人は以下のページに行きます。  
-https://stage.dtgag2dwbg733.amplifyapp.com/?copy_url_pubkey  
+https://segfo.github.io/?copy_url_pubkey#keyexchg
 
 ページに飛ぶと、クリップボードにアクセスしてもいいか聞かれるので「許可する」を押します。  
 （「ブロック」を押した場合は、クリップボードにコピーする支援機能が動作しなくなります。）  
@@ -13,11 +13,11 @@ https://stage.dtgag2dwbg733.amplifyapp.com/?copy_url_pubkey
 > ![image](https://github.com/segfo/x25519keyexchg-web/assets/1256242/01df529d-d4c2-4afc-968d-b9bb36adfc90)
   
 コピーされたURLをファイル受信者にメール等で送ります。  
-`https://stage.dtgag2dwbg733.amplifyapp.com?pubkey=6uAC8-C-rG2hwcjbpDWjN56uEiZGfnIQ7Py0oJ_vAxI`
+`https://segfo.github.io/?pubkey=6uAC8-C-rG2hwcjbpDWjN56uEiZGfnIQ7Py0oJ_vAxI#keyexchg`
 
 ## ファイル受信者の操作
 受信したURLに飛ぶと以下のような画面が表示されるはずです。（都度秘密鍵が生成されるので、ブラウザによって共有されている鍵が異なります。）  
-受信したURL：`https://stage.dtgag2dwbg733.amplifyapp.com?pubkey=6uAC8-C-rG2hwcjbpDWjN56uEiZGfnIQ7Py0oJ_vAxI`  
+受信したURL：`https://segfo.github.io/?pubkey=6uAC8-C-rG2hwcjbpDWjN56uEiZGfnIQ7Py0oJ_vAxI#keyexchg`  
 
 > ![image](https://github.com/segfo/x25519keyexchg-web/assets/1256242/16c7e130-5aec-4331-8a6e-d0ccbe6b6050)
 
